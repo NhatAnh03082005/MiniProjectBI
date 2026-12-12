@@ -18,6 +18,8 @@ Xây dựng hệ thống Business Intelligence tích hợp Generative AI để p
 
 ## Tài liệu hiện hành
 
+- [Báo cáo tổng hợp Giai đoạn 3 (Word)](report/Report_phase3_gr02.docx)
+- [Báo cáo tổng hợp Giai đoạn 3 (PDF)](report/Report_phase3_gr02.pdf)
 - [Thay đổi Giai đoạn 3 và hướng dẫn cập nhật báo cáo](report/GIAI_DOAN_3_THAY_DOI_VA_TRIEN_KHAI.md)
 - [Data Dictionary hiện hành](project_management/DATA_DICTIONARY.md)
 - [Mapping và lineage hiện hành](project_management/SOURCE_TO_TARGET_MAPPING.md)
@@ -68,9 +70,9 @@ Mage ingestion đã hỗ trợ dynamic batch, raw row hash, current-state upsert
 - `sql`: script database, staging, warehouse và audit.
 - `mage_project`: mã nguồn và kiểm thử Mage.ai.
 - `dbt_project`: models, tests, macros, seeds và snapshots dbt.
-- `powerbi`: PBIX, DAX, mockup và theme.
+- `powerbi`: PBIP cộng tác, PBIX bàn giao, semantic model, DAX và dashboard.
 - `ai`: ứng dụng Gemini, script cài/chạy, hướng dẫn và kiểm thử; API key nhập trên giao diện.
 - `report`: nội dung, hình và tài liệu tham khảo của báo cáo.
 - `evidence`: bằng chứng kiểm thử theo từng thành phần.
-- `demo`: kịch bản và bản ghi demo.
+- `demo`: kịch bản, checklist, câu lệnh đối soát và phụ đề phục vụ quay demo; video được nộp riêng.
 - `config`: ví dụ cấu hình không chứa bí mật.
